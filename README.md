@@ -19,8 +19,7 @@ After **3 failed attempts**, the system enters a lockout state until reset.
 ---
 
 ## 📂 Repository Contents
-- `src/Locker.v` → Main Verilog source code  
-- `sim/testbench.v` → Testbench for simulation  
+ Main Verilog source code  
 - `docs/` → Report (LaTeX + PDF) with FSM diagram, flowchart, RTL schematic, and waveforms  
 
 ---
